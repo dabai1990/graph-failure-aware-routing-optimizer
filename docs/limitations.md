@@ -1,0 +1,1 @@
+Simplified simulation, no packet-level realism, heuristic policy only.
